@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment variables (包含 API Key)
+.env
+
+# Build artifacts
+*.log
+npm-debug.log*
+
+# OS specific
+.DS_Store
+Thumbs.db

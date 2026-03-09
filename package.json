@@ -1,0 +1,21 @@
+{
+  "name": "x-search-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for searching X (Twitter) via xAI Grok API",
+  "type": "module",
+  "bin": {
+    "x-search-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
